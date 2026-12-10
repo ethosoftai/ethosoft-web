@@ -254,6 +254,7 @@ export const projects: Project[] = [
 export const team: TeamMember[] = [
   {
     id: "remzi",
+    profile: "/person/remzi-oz/",
     name: "Remzi Öz",
     role: "Team Advisor",
     email: "remzioz@ethosoft.org",
