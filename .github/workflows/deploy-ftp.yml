@@ -30,25 +30,12 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '24'
-          cache: npm
-      - name: Build website
-        run: |
-          npm ci
-          npm run build
-      - name: Stage website
+      - name: Check website
         shell: bash
         run: |
           set -euo pipefail
-          test -s dist/index.html
-          cp .htaccess dist/.htaccess
-          for dir in basarilarimiz kisiler logolar partnerlerimiz; do
-            if [ ! -d "dist/$dir" ]; then
-              cp -R "public/$dir" "dist/$dir"
-            fi
-          done
+          test -s public_html/index.html
+          test -s public_html/.htaccess
 
       - name: Upload to public_html
         env:
@@ -80,7 +67,7 @@ jobs:
           if protocol not in ("ftp", "ftps"):
               raise SystemExit("Unsupported FTP protocol.")
 
-          root = Path(os.environ["GITHUB_WORKSPACE"]) / "dist"
+          root = Path(os.environ["GITHUB_WORKSPACE"]) / "public_html"
           if any(p.is_symlink() for p in root.rglob("*")):
               raise SystemExit("Deployment contains a symbolic link; refusing to upload.")
           client = (ftplib.FTP_TLS(context=ssl.create_default_context(), timeout=60)

@@ -1,0 +1,50 @@
+# Ethosoft
+
+> Ethosoft, İstanbul'da Pertevniyal Lisesi'nde kurulan bir yapay zekâ araştırma ekibidir. Türkçe dil modeli ailesi Mercan'ı geliştiriyor; dil modelleri, güvenlik ve değerlendirme üzerine yayın yapıyor.
+
+Ethosoft (bazı yarışma kayıtlarında eski adıyla Ethos AI) Türkçe dil modeli ailesi Mercan'ı geliştirir. Mercan chat.ethosoft.org adresinde denenebilir; modeller huggingface.co/MercanAI'de yayımlanır. İletişim: merhaba@ethosoft.org.
+
+In English: Ethosoft is an AI research team founded at Pertevniyal High School in Istanbul, Türkiye. It builds Mercan, a family of Turkish language models, and publishes research on language models, safety and evaluation (EMNLP 2026, COLM 2026 workshops).
+
+## Sayfalar
+
+- [Mercan](https://ethosoft.org/mercan/): Mercan'ın ne olduğu, neyi iyi yaptığı ve neyi yapamadığı, sık sorulanlar.
+- [Araştırma](https://ethosoft.org/arastirma/): Tüm yayınlar.
+- [Yolculuğumuz](https://ethosoft.org/yolculuk/): 2025-2026 yarışmaları ve dönüm noktaları.
+- [Şirket](https://ethosoft.org/sirket/): Tanım, ilkeler, ekip ve birlikte çalışılan kurumlar.
+- [İletişim](https://ethosoft.org/iletisim/)
+
+## Ekip (beşi de kurucu ortak)
+
+- [Ömer Faruk Aksoy](https://ethosoft.org/person/omer-faruk-aksoy/): Kurucu ortak, CEO. Ethosoft'u yönetiyor; Mercan'ın ön eğitim verisi üzerinde çalışıyor.
+- [Nedim Mutlu Sezer](https://ethosoft.org/person/nedim-mutlu-sezer/): Kurucu ortak, CTO. Ekibin teknik yönünü belirliyor; Türkçe için yeni mimariler geliştiriyor.
+- [Yağız Ekrem Dalar](https://ethosoft.org/person/yagiz-ekrem-dalar/): Kurucu ortak, Araştırma Direktörü. Ethosoft'taki araştırmaları koordine ediyor; Mercan'da SFT ve ajan yetenekleri.
+- [Ahmet Rıfat Öztürk](https://ethosoft.org/person/ahmet-rifat-ozturk/): Kurucu ortak, Mercan Ürün Lideri. Mercan'ın ürün lideri; eğitim sonrası aşamada uzman.
+- [Feyzi Arda Salihoğlu](https://ethosoft.org/person/feyzi-arda-salihoglu/): Kurucu ortak, Ses Sistemleri. Mercan'ın ses sistemleri: konuşmadan yazıya, yazıdan konuşmaya.
+
+## Adresler
+
+- Vadi İstanbul: Vadi İstanbul Park Etabı, Kemerburgaz Cd., D:7A Blok, Ayazağa, 34475 Sarıyer/İstanbul
+- Terminal İstanbul: Terminal İstanbul, Atatürk Havalimanı, Yeşilköy, Bakırköy/İstanbul
+
+## Bağlantılar
+
+- [LinkedIn](https://www.linkedin.com/company/ethos-ai-team/)
+- [Instagram](https://www.instagram.com/ethosoft/)
+- [GitHub](https://github.com/ethosoftai)
+- [Hugging Face](https://huggingface.co/MercanAI)
+- [Mercan'ı dene](https://chat.ethosoft.org)
+
+## Yayınlar
+
+- [NEDOQwen: Diagnosing and Repairing a Turkish-Centric Small Language Model for Multilingual Evaluation](https://ethosoft.org/papers/nedoqwen/): Bildiri, EMNLP 2026 / MRL, Ekim 2026. DOI: 10.18653/2026.mrl-1.2.
+- [Sentence-Level Foresight in Small Language Models: A Diagnostic Study of Learning Signals and Calibration](https://ethosoft.org/papers/foresight-is-not-enough/): Bildiri, EMNLP 2026 / BabyLM, Ekim 2026. DOI: 10.18653/2026.babylm-main.2.
+- [Is Safety Grounded or Detachable? Removal-Cost Audits for Open-Weight Language Models](https://ethosoft.org/papers/mycelium/): Bildiri, EMNLP 2026 / GroundLM, Ekim 2026. DOI: 10.18653/2026.groundlm-1.12.
+- [A GPU-Accelerated Stability Atlas for Delayed Neural Networks in Sensor-Driven AI Systems](https://ethosoft.org/papers/stability-atlas/): Sözlü bildiri, ISTAI 2026, Ekim 2026.
+- [UGTC: Uncertainty-Gated Temporal Credit — A Modular Advantage Estimator for Actor-Critic RL](https://ethosoft.org/papers/ugtc/): Dergi makalesi, UYES Journal 1(1), 9 Ekim 2026.
+- [Efficient Rewarding of Agent Plans Without LLM-as-Judge: Goal Drift Score for GRPO](https://ethosoft.org/papers/goal-drift/): Atölye bildirisi, COLM 2026 / Efficient Reasoning, 9 Ekim 2026.
+- [RefSeg-CA: Auditing command compliance in generalized referring segmentation](https://ethosoft.org/papers/refseg-ca/): Ön baskı, SSRN, 24 Eylül 2026. DOI: 10.2139/ssrn.7519280.
+- [Exposing Contextual Amnesia in Vision–Language Segmentation: A Diagnostic Benchmark of Compositional, Relational, and Absence-Aware Referring Expressions](https://ethosoft.org/papers/contextual-amnesia/): Ön baskı, Research Square, 4 Ağustos 2026. DOI: 10.21203/rs.3.rs-10558897/v1.
+- [Testing Surprisal as a Compute-Allocation Signal: A Preregistered Long-Horizon Study of Causal Token Routing](https://ethosoft.org/papers/surprise/): Ön baskı, Zenodo, 31 Temmuz 2026. DOI: 10.5281/zenodo.21718745.
+- [When Training Order Becomes the Algorithm: Endpoint-Induced Collapse and Memorization Without Rule Generalization](https://ethosoft.org/papers/epilang/): Ön baskı, Zenodo, 31 Temmuz 2026. DOI: 10.5281/zenodo.21718516.
+- [Code2Board: A Material-Aware LLM-Agent Toolchain for Scaffolded Microcontroller Education](https://ethosoft.org/papers/code2board/): Atölye sunumu, RoboCup 2026 / WEROB, Temmuz 2026.

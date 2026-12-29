@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEDOQwen: Diagnosing and Repairing a Turkish-Centric Small Language… | Ethosoft</title>
+<meta name="description" content="Multilingual language modeling is often evaluated through broad aggregate scores, yet language-specific failures can remain hidden, especially for…">
+<link rel="canonical" href="https://ethosoft.org/papers/nedoqwen/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Ethosoft"><meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="NEDOQwen: Diagnosing and Repairing a Turkish-Centric Small Language… | Ethosoft"><meta property="og:description" content="Multilingual language modeling is often evaluated through broad aggregate scores, yet language-specific failures can remain hidden, especially for…">
+<meta property="og:url" content="https://ethosoft.org/papers/nedoqwen/"><meta property="og:image" content="https://ethosoft.org/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ethosoft.org/#org", "name": "Ethosoft", "alternateName": ["Ethos AI", "Ethosoft AI Team"], "url": "https://ethosoft.org/", "logo": "https://ethosoft.org/assets/icon-512.png", "email": "merhaba@ethosoft.org", "description": "Ethosoft, İstanbul'da Pertevniyal Lisesi'nde kurulan bir yapay zekâ araştırma ekibidir. Türkçe dil modeli ailesi Mercan'ı geliştiriyor; dil modelleri, güvenlik ve değerlendirme üzerine yayın yapıyor.", "address": [{"@type": "PostalAddress", "streetAddress": "Vadi İstanbul Park Etabı, Kemerburgaz Cd. D:7A Blok, Ayazağa", "addressLocality": "Sarıyer", "addressRegion": "İstanbul", "postalCode": "34475", "addressCountry": "TR"}, {"@type": "PostalAddress", "streetAddress": "Terminal İstanbul, Atatürk Havalimanı, Yeşilköy", "addressLocality": "Bakırköy", "addressRegion": "İstanbul", "addressCountry": "TR"}], "location": [{"@type": "Place", "name": "Vadi İstanbul", "address": {"@type": "PostalAddress", "streetAddress": "Vadi İstanbul Park Etabı, Kemerburgaz Cd. D:7A Blok, Ayazağa", "addressLocality": "Sarıyer", "addressRegion": "İstanbul", "postalCode": "34475", "addressCountry": "TR"}}, {"@type": "Place", "name": "Terminal İstanbul", "address": {"@type": "PostalAddress", "streetAddress": "Terminal İstanbul, Atatürk Havalimanı, Yeşilköy", "addressLocality": "Bakırköy", "addressRegion": "İstanbul", "addressCountry": "TR"}}], "sameAs": ["https://www.linkedin.com/company/ethos-ai-team/", "https://www.instagram.com/ethosoft/", "https://github.com/ethosoftai", "https://huggingface.co/MercanAI"], "founder": [{"@id": "https://ethosoft.org/person/omer-faruk-aksoy/#kisi"}, {"@id": "https://ethosoft.org/person/nedim-mutlu-sezer/#kisi"}, {"@id": "https://ethosoft.org/person/yagiz-ekrem-dalar/#kisi"}, {"@id": "https://ethosoft.org/person/ahmet-rifat-ozturk/#kisi"}, {"@id": "https://ethosoft.org/person/feyzi-arda-salihoglu/#kisi"}], "knowsAbout": ["Büyük dil modelleri", "Türkçe doğal dil işleme", "Yapay zekâ güvenliği", "Model değerlendirme"]}, {"@type": "WebSite", "@id": "https://ethosoft.org/#site", "url": "https://ethosoft.org/", "name": "Ethosoft", "inLanguage": "tr", "publisher": {"@id": "https://ethosoft.org/#org"}}, {"@type": "WebPage", "@id": "https://ethosoft.org/papers/nedoqwen/#sayfa", "url": "https://ethosoft.org/papers/nedoqwen/", "name": "NEDOQwen: Diagnosing and Repairing a Turkish-Centric Small Language… | Ethosoft", "description": "Multilingual language modeling is often evaluated through broad aggregate scores, yet language-specific failures can remain hidden, especially for…", "isPartOf": {"@id": "https://ethosoft.org/#site"}, "inLanguage": "tr", "about": {"@id": "https://ethosoft.org/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://ethosoft.org/"}, {"@type": "ListItem", "position": 2, "name": "Araştırma", "item": "https://ethosoft.org/arastirma/"}, {"@type": "ListItem", "position": 3, "name": "NEDOQwen: Diagnosing and Repairing a Turkish-Centric Small Language…", "item": "https://ethosoft.org/papers/nedoqwen/"}]}, {"@type": "ScholarlyArticle", "@id": "https://ethosoft.org/papers/nedoqwen/#makale", "headline": "NEDOQwen: Diagnosing and Repairing a Turkish-Centric Small Language Model for Multilingual Evaluation", "name": "NEDOQwen: Diagnosing and Repairing a Turkish-Centric Small Language Model for Multilingual Evaluation", "url": "https://ethosoft.org/papers/nedoqwen/", "inLanguage": "en", "datePublished": "2026-10", "publisher": {"@id": "https://ethosoft.org/#org"}, "isPartOf": {"@type": "CreativeWork", "name": "Proceedings of the MRL Workshop at EMNLP 2026"}, "sameAs": ["https://aclanthology.org/2026.mrl-1.2/", "https://doi.org/10.18653/2026.mrl-1.2"], "author": [{"@type": "Person", "@id": "https://ethosoft.org/person/ahmet-rifat-ozturk/#kisi", "name": "Ahmet Rıfat Öztürk", "url": "https://ethosoft.org/person/ahmet-rifat-ozturk/"}, {"@type": "Person", "@id": "https://ethosoft.org/person/yagiz-ekrem-dalar/#kisi", "name": "Yağız Ekrem Dalar", "url": "https://ethosoft.org/person/yagiz-ekrem-dalar/"}, {"@type": "Person", "@id": "https://ethosoft.org/person/nedim-mutlu-sezer/#kisi", "name": "Nedim Mutlu Sezer", "url": "https://ethosoft.org/person/nedim-mutlu-sezer/"}, {"@type": "Person", "@id": "https://ethosoft.org/person/omer-faruk-aksoy/#kisi", "name": "Ömer Faruk Aksoy", "url": "https://ethosoft.org/person/omer-faruk-aksoy/"}, {"@type": "Person", "@id": "https://ethosoft.org/person/feyzi-arda-salihoglu/#kisi", "name": "Feyzi Arda Salihoğlu", "url": "https://ethosoft.org/person/feyzi-arda-salihoglu/"}], "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.18653/2026.mrl-1.2"}, "abstract": "Multilingual language modeling is often evaluated through broad aggregate scores, yet language-specific failures can remain hidden, especially for morphologically rich and underrepresented languages. We present NEDOQwen, a Turkish-centric 0.824B decoder-only small language model research artifact, and use it to study a low-cost diagnosis-and-repair workflow for Turkish evaluation. Internal Turkish instruction diagnostics improve after supervised fine-tuning, but external Turkish and Turkic multiple-choice benchmarks reveal weak academic knowledge and severe answer-label bias. A compact benchmark-safe repair stage yields a small improvement on TurkishMMLU-sub, from 18.11% to 21.00%, and a larger improvement on TUMLU-mini Turkish, from 21.33% to 32.22%, while an answer-label-only ablation reaches 19.56% and 27.00%. We further analyze tokenizer coverage, internal-vs-external evaluation mismatch, prediction-label distributions, paired uncertainty, and compute cost. The contribution is not a state-of-the-art Turkish model, but an auditable case study showing how small language-specific models can expose and partially repair multilingual evaluation failures while remaining unreliable."}]}</script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header>
+<nav class="kap" id="nav" aria-label="Ana menü">
+<ul><li><a href="/mercan/">Mercan</a></li><li><a href="/arastirma/" aria-current="page">Araştırma</a></li><li><a href="/yolculuk/">Yolculuğumuz</a></li></ul>
+<a class="marka" href="/" aria-label="Ethosoft ana sayfa"><img class="logo-a" src="/assets/logo.png" alt="Ethosoft" width="134" height="24"><img class="logo-k" src="/assets/logo-acik.png" alt="Ethosoft" width="134" height="24"></a>
+<ul><li><a href="/sirket/">Şirket</a></li><li><a href="/iletisim/">İletişim</a></li><li><a class="dugme" href="https://chat.ethosoft.org" style="color:var(--bg);background:var(--ink)">Mercan'ı dene</a></li></ul>
+<button class="dugme ikincil menu-ac" id="menuAc" aria-expanded="false" aria-controls="nav">Menü</button>
+</nav>
+</header>
+<main id="icerik">
+
+<div class="kap makale">
+<nav class="kirinti" aria-label="Konum"><a href="/arastirma/">Araştırma</a> / Bildiri</nav>
+<h1 lang="en">NEDOQwen: Diagnosing and Repairing a Turkish-Centric Small Language Model for Multilingual Evaluation</h1>
+<div class="meta"><span>Bildiri</span><span>Proceedings of the MRL Workshop at EMNLP 2026</span><time datetime="2026-10">Ekim 2026</time></div>
+<div class="yazarlar"><a href="/person/ahmet-rifat-ozturk/">Ahmet Rıfat Öztürk</a>, <a href="/person/yagiz-ekrem-dalar/">Yağız Ekrem Dalar</a>, <a href="/person/nedim-mutlu-sezer/">Nedim Mutlu Sezer</a>, <a href="/person/omer-faruk-aksoy/">Ömer Faruk Aksoy</a>, <a href="/person/feyzi-arda-salihoglu/">Feyzi Arda Salihoğlu</a></div>
+<div class="satir"><a class="dugme" href="https://aclanthology.org/2026.mrl-1.2/">Makaleyi aç</a><a class="dugme ikincil" href="https://aclanthology.org/2026.mrl-1.2.pdf">PDF</a><a class="dugme ikincil" href="https://doi.org/10.18653/2026.mrl-1.2">DOI: 10.18653/2026.mrl-1.2</a></div>
+<div class="ozet"><h2>Özet</h2><p lang="en">Multilingual language modeling is often evaluated through broad aggregate scores, yet language-specific failures can remain hidden, especially for morphologically rich and underrepresented languages. We present NEDOQwen, a Turkish-centric 0.824B decoder-only small language model research artifact, and use it to study a low-cost diagnosis-and-repair workflow for Turkish evaluation. Internal Turkish instruction diagnostics improve after supervised fine-tuning, but external Turkish and Turkic multiple-choice benchmarks reveal weak academic knowledge and severe answer-label bias. A compact benchmark-safe repair stage yields a small improvement on TurkishMMLU-sub, from 18.11% to 21.00%, and a larger improvement on TUMLU-mini Turkish, from 21.33% to 32.22%, while an answer-label-only ablation reaches 19.56% and 27.00%. We further analyze tokenizer coverage, internal-vs-external evaluation mismatch, prediction-label distributions, paired uncertainty, and compute cost. The contribution is not a state-of-the-art Turkish model, but an auditable case study showing how small language-specific models can expose and partially repair multilingual evaluation failures while remaining unreliable.</p>
+<h2>Atıf</h2>
+<div class="atif"><button type="button" data-kopyala>Kopyala</button><pre>@inproceedings{ozturk2026nedoqwen,
+  title = {{NEDOQwen: Diagnosing and Repairing a Turkish-Centric Small Language Model for Multilingual Evaluation}},
+  author = {Ahmet Rıfat Öztürk and Yağız Ekrem Dalar and Nedim Mutlu Sezer and Ömer Faruk Aksoy and Feyzi Arda Salihoğlu},
+  year = {2026},
+  booktitle = {Proceedings of the MRL Workshop at EMNLP 2026},
+  pages = {19--26},
+  doi = {10.18653/2026.mrl-1.2},
+  url = {https://aclanthology.org/2026.mrl-1.2/}
+}</pre></div>
+</div>
+<div class="onceki">Bu çalışmanın önceki sürümü: <a href="https://doi.org/10.21203/rs.3.rs-10384535/v1"><b>NEDOQwen: An Auditable Low-Cost Diagnosis-and-Repair Study for a Turkish-Centric 0.824B Language Model</b></a> (Research Square ön baskısı, 16 Temmuz 2026). <a href="/papers/nedoqwen/NEDOQwen-technical-report.pdf">Teknik rapor (PDF)</a> · <a href="/papers/nedoqwen/citation.bib">Ön baskı BibTeX</a></div>
+</div>
+</main>
+<footer>
+<div class="kap">
+<div class="ust">
+<div><img src="/assets/logo-acik.png" alt="Ethosoft" width="145" height="26" loading="lazy"><p>İnsanı merkeze alan yapay zekâ. <a href="mailto:merhaba@ethosoft.org">merhaba@ethosoft.org</a></p></div>
+<div><h4>Ethosoft</h4><ul><li><a href="/mercan/">Mercan</a></li><li><a href="/arastirma/">Araştırma</a></li><li><a href="/yolculuk/">Yolculuğumuz</a></li><li><a href="/sirket/">Şirket</a></li><li><a href="/iletisim/">İletişim</a></li></ul></div>
+<div><h4>Bağlantılar</h4><ul><li><a href="https://www.linkedin.com/company/ethos-ai-team/">LinkedIn</a></li><li><a href="https://www.instagram.com/ethosoft/">Instagram</a></li><li><a href="https://github.com/ethosoftai">GitHub</a></li><li><a href="https://huggingface.co/MercanAI">Hugging Face</a></li><li><a href="https://chat.ethosoft.org">chat.ethosoft.org</a></li></ul></div>
+<div><h4>Adresler</h4><address><b>Vadi İstanbul</b><br>Vadi İstanbul Park Etabı, Kemerburgaz Cd.<br>D:7A Blok, Ayazağa<br>34475 Sarıyer/İstanbul</address><address><b>Terminal İstanbul</b><br>Atatürk Havalimanı, Yeşilköy<br>Bakırköy/İstanbul</address></div>
+</div>
+<div class="alt">© 2026 Ethosoft</div>
+</div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

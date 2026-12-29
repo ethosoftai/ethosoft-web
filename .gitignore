@@ -7,3 +7,7 @@ dist/basarilarimiz/
 dist/kisiler/
 dist/logolar/
 dist/partnerlerimiz/
+
+# Site üreticisinin geçici çıktısı
+kaynak/out/
+__pycache__/

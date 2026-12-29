@@ -1,0 +1,69 @@
+DirectoryIndex index.html
+Options -Indexes
+ErrorDocument 404 /404.html
+AddDefaultCharset utf-8
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# http -> https, www -> ethosoft.org
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://ethosoft.org/$1 [R=301,L,NE]
+
+# Eski site adresleri -> yeni sayfalar (kalıcı)
+RewriteRule ^experiments/risk-routed-heterogeneous-kv-memory/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/context-aware-cyberbullying-protection/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/neuropathy-and-myopathy-emg-analysis/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/machine-learning-for-collider-events/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/ultrasound-heart-failure-assessment/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/protein-mutation-and-drug-screening/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/explainable-cardiomegaly-screening/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^models/qwen3-research-reasoning-json-rl/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/colonoscopy-polyp-segmentation/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/epilepsy-early-warning-system/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/mody2-variant-classification/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^conferences-workshops/south-korea/?$ /yolculuk/ [R=301,L,NE]
+RewriteRule ^works/fundus-and-oct-eye-analysis/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/ai-english-exam-evaluation/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/traffic-aware-eco-routing/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/lunar-image-enhancement/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/ai-digital-stethoscope/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/studium-ai-study-coach/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^conferences-workshops/colm/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^papers/tr-docvqa-synth/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^works/ai-music-scoring/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^conferences-workshops/?$ /yolculuk/ [R=301,L,NE]
+RewriteRule ^works/nedotokenizer/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^person/remzi-oz/?$ /sirket/ [R=301,L,NE]
+RewriteRule ^works/dart-rift/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^papers/Ethgent/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^experiments/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^papers/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^models/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^person/?$ /sirket/ [R=301,L,NE]
+RewriteRule ^works/?$ /arastirma/ [R=301,L,NE]
+RewriteRule ^apps/?$ /mercan/ [R=301,L,NE]
+RewriteRule ^papers/models/ /arastirma/ [R=301,L,NE]
+RewriteRule ^(basarilarimiz|partnerlerimiz|logolar)/ /yolculuk/ [R=301,L,NE]
+
+RewriteRule (^|/)\.git(?:/|$) - [F,L,NC]
+</IfModule>
+
+<FilesMatch "^(\.env|\.gitignore|\.cpanel\.yml|config\.php|composer\.(json|lock)|package(-lock)?\.json)$">
+Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+<FilesMatch "\.(css|js|png|jpg|jpeg|webp|svg|ico|mp4)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+<FilesMatch "\.html$">
+Header set Cache-Control "public, max-age=600"
+</FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml text/plain application/xml
+</IfModule>
